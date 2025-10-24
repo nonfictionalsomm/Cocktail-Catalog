@@ -1,0 +1,5 @@
+{
+  "name": "Cocktail Catalog",
+  "description": "A searchable catalog of classic and modern cocktails, providing recipes, history, and variations for mixology enthusiasts. Generated from user-provided data.",
+  "requestFramePermissions": []
+}
